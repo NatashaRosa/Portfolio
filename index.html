@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Ficheiro de arranque (index.html), em todo site existente. Sempre fica na pasta raiz. 
+ Nao dentro de outras pastas, como pasta html. Dentro da pasta html fica as outras paginas-->
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inicial-scale=1.0">
+    <title>Portfólio Digital</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Coloca um icone no titulo no separador da pagina-->
+    <link rel="shortcut icon" href="./images/mini_logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/index.css"> <!-- sempre depois de tudo. em ultimo-->
+
+</head>
+
+<body>
+    <header> <!-- cabeçalho -->
+        <img class="mini_logo" src="./images/mini_logo.png" alt="Mini Logo">
+        <!-- Sempre colocar descrição de uma imagem no ALT.-->
+        <h1 class="libre-baskerville-fonte-1"> Olá, sou a </h1>
+
+        <h1 class="nome"> Natasha Rosa! </h1>
+        <p> Técnica de Informática – Sistemas </p>
+    </header>
+
+    <main> <!-- sessao principal -->
+        <section class="section-background-0">
+            <h2> Sobre mim </h2>
+
+            <div class="text-about"> <!-- agrupar uma divisao. um paragrafo, por exemplo.-->
+                <p> Concluí a formação de Técnica de Informática – Sistemas (Nível 4). </p>
+
+                <p> Ao longo da minha formação, tive contacto com tecnologias como HTML, CSS, JavaScript, C++, Python e
+                    SQL, aplicando os conhecimentos adquiridos através de projetos práticos e exercícios.</p>
+
+                <p> Gosto de perceber como cada linha de código funciona, experimentar diferentes soluções e encontrar
+                    formas de resolver problemas. Tenho interesse em explorar diferentes áreas da informática,
+                    nomeadamente Front-end, Back-end e Dados. </p>
+
+                <p> Estou à procura de uma oportunidade de estágio profissional ou de uma posição na área da
+                    informática.
+                    Uma equipa
+                    onde possa colocar em prática o que aprendi, ganhar experiência e continuar a
+                    desenvolver as minhas competências, contribuindo com dedicação e vontade de aprender.
+                </p>
+
+                <p> Neste portofólio podes encontrar alguns dos projetos que desenvolvi e acompanhar o meu percurso e
+                    evolução. </p>
+
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2 class="baskervville-sc-fonte-2"> Projetos </h2>
+
+            <!-- Cartao -->
+            <!-- -->
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <!-- coluna - medio(tablet) - 6 colunas, abaixo disso fica 1 so. Tipo no telemovel fica 1 so.-->
+                        <img src="./images/html_css.jfif" class="img-fluid rounded-start" alt="html_css">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title"> Loja Artesanal (Peonies & Sunflowers)</h5>
+                            <p class="card-text">Projeto desenvolvido em contexto de sala de aula, utilizando HTML, CSS
+                                e JavaScript. Uma loja online de produtos artesanais, criada para colocar em prática os
+                                conhecimentos de desenvolvimento Front-end.</p>
+                            <p class="card-text"><small class="text-body-secondary">In Progress...</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <h3 class="baskervville-sc-fonte-2"> C++ </h3>
+        <div class="card mb-3">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <!-- coluna - medio(tablet) - 6 colunas, abaixo disso fica 1 so. Tipo no telemovel fica 1 so.-->
+                    <img src="./images/html_css.jfif" class="img-fluid rounded-start" alt="html_css">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title"> Projeto C++</h5>
+                        <p class="card-text"></p>
+                        <p class="card-text"><small class="text-body-secondary">In Progress...</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="baskervville-sc-fonte-2"> Projeto Python </h3>
+        <div class="card mb-3">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <!-- coluna - medio(tablet) - 6 colunas, abaixo disso fica 1 so. Tipo no telemovel fica 1 so.-->
+                    <img src="./images/html_css.jfif" class="img-fluid rounded-start" alt="html_css">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title"></h5>
+                        <p class="card-text"></p>
+                        <p class="card-text"><small class="text-body-secondary">In Progress...</small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </section>
+
+        <section class="section-background-0">
+            <h2 class="baskervville-sc-fonte-2"> Colaboração em Projetos </h2>
+        </section>
+
+        <section class="section-background-0">
+            <h2 class="baskervville-sc-fonte-2"> Contacto </h2>
+        </section>
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
+
+<!-- todo script em ultimo-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>

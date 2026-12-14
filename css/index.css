@@ -1,0 +1,152 @@
+/* O css precisa coincidir com o nome da pagina. 1 css por pagina. Melhor para organizar.*/
+
+/*Font do google fonts -- @ é import*/
+@import url('https://googleapis.com');
+
+
+/*<weight>: Use a value from 400 to 700*/
+/* <uniquifier>: Use a unique and descriptive class name*/
+.libre-baskerville-fonte-1 {
+    font-family: "Libre Baskerville", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.baskervville-sc-fonte-2 {
+    font-family: "Baskervville SC", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/*Pega toda a pagina *{} 
+retira todo "lixo" de margens e pega a pagina toda*/
+* {
+    margin: 0;
+    /*retiro todas as margens de toda a pagina */
+    padding: 0;
+    /*tudo oque existir de paddings nos elementos tambem retira.*/
+    max-width: 100%;
+    /*fica em toda a pagina */
+}
+
+body {
+    position: relative;
+    min-height: 100%;
+
+    /* Cada linha é uma camada, com o formato:
+     imagem  posição / tamanho  repetição
+     A primeira fica por cima e a última fica por baixo. */
+    background:
+        /*TOPO:flores de cima.
+       Colado ao topo da página, só aparece uma vez e desce com o scroll. */
+        url("../images/fundo-topo.jpg") top center / 100% auto no-repeat,
+
+        /*BASE: flor do canto inferior direito.
+       Colada ao fim da página, só aparece uma vez, no final do site. */
+        url("../images/fundo-base.jpg") bottom center / 100% auto no-repeat,
+
+        /*TEXTURA: papel de fundo.
+       Começa no topo e continua por todo o site, na vertical. */
+        url("../images/textura.jpg") top center / 100% auto repeat-y;
+
+    /* Mistura as 3 camadas (pela mesma ordem de cima):
+     topo e base fundem-se com o papel (o branco desaparece),
+     e a textura fica normal, por baixo de tudo. */
+    background-blend-mode: multiply, multiply, normal;
+}
+
+
+header {
+    /* Espaçamento generoso em cima, à direita e em baixo */
+    padding: 50px 8% 40px 20px;
+    text-align: right;
+    position: relative;
+
+    /* Garante que o header ocupa a altura da imagem de topo.
+       Podes ajustar este valor (ex: 35vh, 45vh ou 350px) conforme a altura da tua flor */
+    min-height: 38%;
+
+    /* Opcional: centra verticalmente o teu nome dentro do espaço do topo */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.mini_logo {
+    height: 100px;
+    /*altura*/
+
+    border-radius: 10px;
+    /*Arredonda os cantos*/
+
+    position: absolute;
+    /*coloca no canto esquerdo bem na ponta*/
+    top: 0;
+    left: 0;
+    /*sombra removida*/
+}
+
+/*Mexe so no H1 do HEADER.*/
+header h1 {
+    padding-top: 5px;
+    /*margem acima do h1 do header*/
+}
+
+.nome {
+    /*Letra LIBRE do nome*/
+    font-family: "Libre Baskerville", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*altera so o h2 e h3 do main.*/
+main h2,
+main h3 {
+    padding: 10px;
+    text-align: center;
+    /* Empurra o início do conteúdo principal para baixo da imagem de topo */
+    /* Ajusta o valor '25vw' (ex: 20vw ou 30vw) até o "Sobre mim" ficar logo abaixo da flor */
+    margin-top: 23%;
+    /*Letra Libre do nome*/
+    font-family: "Libre Baskerville", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+section {
+    /* faz margem em cima*/
+    margin-top: 50px;
+    width: 100%;
+}
+
+
+.text-about {
+    width: 75%;
+    /*Texto so ocupa 75% da tela total*/
+    text-align: justify;
+    /*Justify pra textos assim.*/
+    /*auto deixa pras margens ficarem automaticas com o justify*/
+    margin-left: auto;
+    margin-right: auto;
+
+    /*cria uma margem entre o fim do paragrafo e o outro elemento, nesse caso do elemento do menu.*/
+    padding-bottom: 20px;
+
+}
+
+.card {
+    width: 100%;
+    border-style: none;
+    background-color: transparent;
+    /*deixa os cards transparentes*/
+}
+
+/* Deixa a imagem em preto e branco */
+.img-pb {
+    filter: grayscale(100%);
+}
